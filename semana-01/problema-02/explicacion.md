@@ -36,6 +36,6 @@ Utilizar un `Map` en lugar de dos ciclos anidados redujo la complejidad temporal
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/two-sum/submissions/2210361972/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 16:43
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** 689ca7677477d8fac3a454db625e456cb65a5ae3
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/689ca7677477d8fac3a454db625e456cb65a5ae3
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 16:48
