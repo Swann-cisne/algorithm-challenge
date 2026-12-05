@@ -1,41 +1,41 @@
-# Problema 03: Valid Parentheses
+# Problema 03: 3Sum
 
 ## 1. Identificación
 * **Ejercicio dentro del reto:** Problema 03 (Semana 1)
-* **Número oficial en LeetCode:** 20
-* **Nombre:** Valid Parentheses
-* **URL:** https://leetcode.com/problems/valid-parentheses/
-* **Dificultad:** Easy
+* **Número oficial en LeetCode:** 15
+* **Nombre:** 3Sum
+* **URL:** https://leetcode.com/problems/3sum/
+* **Dificultad:** Medium
 * **Lenguaje:** JavaScript
 
 ## 2. Comprensión del enunciado
-* **Explicación:** Dada una cadena `s` que contiene únicamente los caracteres `(`, `)`, `{`, `}`, `[` y `]`, determinar si la cadena de entrada es válida (los paréntesis abiertos deben cerrarse con el mismo tipo y en el orden correcto).
-* **Entradas:** Una cadena de texto `s`.
-* **Salida esperada:** Un valor booleano (`true` si la secuencia es válida, `false` en caso contrario).
-* **Restricciones principales:** `1 <= s.length <= 10^4`, y `s` consiste exclusivamente en paréntesis `'()[]{}'`.
+* **Explicación:** Dado un arreglo de enteros `nums`, devolver todas las tripletas únicas `[nums[i], nums[j], nums[k]]` con índices distintos (`i != j`, `i != k`, `j != k`) tales que `nums[i] + nums[j] + nums[k] === 0`. La solución no debe contener tripletas duplicadas.
+* **Entradas:** Un arreglo de números enteros `nums`.
+* **Salida esperada:** Un arreglo bidimensional con todas las tripletas únicas que suman `0`.
+* **Restricciones principales:** `3 <= nums.length <= 3000`, `-10^5 <= nums[i] <= 10^5`.
 
 ## 3. Estrategia de solución
-Se utilizó una **pila (`Stack`)** mediante un arreglo y un objeto diccionario de correspondencias (`pairs`). Al recorrer cada carácter de la cadena, si es un símbolo de apertura se apila (`push`); si es de cierre, se extrae el último elemento apilado (`pop`) y se comprueba si coincide con su apertura correspondiente. Al finalizar, la pila debe quedar completamente vacía.
+Se aplicó **ordenamiento previo seguido de la técnica de dos punteros (*Two Pointers*)**. Primero se ordena el arreglo de forma ascendente ($O(n \log n)$). Luego se fija un elemento base `nums[i]` y se desplazan dos punteros (`left = i + 1` y `right = nums.length - 1`) hacia el centro según si la suma es menor o mayor a cero, saltando valores adyacentes idénticos para evitar tripletas repetidas.
 
 ## 4. Complejidad temporal
-* **Notación Big O:** $O(n)$
-* **Justificación:** Se recorre la cadena `s` de longitud $n$ una única vez, realizando operaciones de inserción (`push`) y extracción (`pop`) en tiempo constante $O(1)$ por carácter.
+* **Notación Big O:** $O(n^2)$
+* **Justificación:** El ordenamiento inicial toma $O(n \log n)$ y el ciclo principal recorre hasta $n$ elementos ejecutando una búsqueda lineal con dos punteros de $O(n)$ en cada iteración, resultando en $O(n \log n + n^2) = O(n^2)$.
 
 ## 5. Complejidad espacial
-* **Notación Big O:** $O(n)$
-* **Justificación:** En el peor de los casos (cuando todos los caracteres de la cadena son símbolos de apertura), la pila almacena hasta $n$ caracteres.
+* **Notación Big O:** $O(1)$ (sin contar el arreglo de salida) o $O(\log n)$ por la pila interna del algoritmo de ordenamiento.
+* **Justificación:** No se utilizan estructuras auxiliares proporcionales al tamaño de entrada más allá de variables de control de índices.
 
 ## 6. Casos relevantes
-* **Caso normal:** Entrada: `s = "()[]{}"` $\rightarrow$ Salida: `true`.
-* **Caso límite:** Entrada: `s = "([)]"` o `s = "("` (cierre desordenado o apertura sin cierre) $\rightarrow$ Salida: `false`.
+* **Caso normal:** Entrada: `nums = [-1, 0, 1, 2, -1, -4]` $\rightarrow$ Salida: `[[-1, -1, 2], [-1, 0, 1]]`.
+* **Caso límite:** Entrada: `nums = [0, 0, 0, 0]` (múltiples ceros duplicados) $\rightarrow$ Salida: `[[0, 0, 0]]`.
 
 ## 7. Reflexión breve
-El uso de una estructura LIFO (*Last-In, First-Out*) mediante una pila resuelve de forma natural el anidamiento de símbolos sin necesidad de realizar múltiples pasadas ni reemplazos repetitivos sobre la cadena.
+Ordenar el arreglo previamente reduce un problema cúbico de fuerza bruta ($O(n^3)$) a uno cuadrático ($O(n^2)$) y simplifica enormemente la eliminación de duplicados sin requerir conjuntos hash adicionales.
 
 ## 8. Evidencia y trazabilidad
 * **Capturas:** `./evidencias/accepted.png`
-* **URL del envío Accepted:** https://leetcode.com/problems/valid-parentheses/submissions/2210367921/
-* **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:12
-* **Commit SHA:** a73a1f161252616861c91544da9a9aeee99d84a2
-* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/a73a1f161252616861c91544da9a9aeee99d84a2
-* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 17:17
+* **URL del envío Accepted:** https://leetcode.com/problems/3sum/submissions/2210372311/
+* **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:33
+* **Commit SHA:** [Pendiente]
+* **Enlace permanente al commit:** [Pendiente]
+* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
