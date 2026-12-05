@@ -1,1 +1,14 @@
-# algorithm-challenge
+
+# Algorithm Challenge - Reto de Algoritmos en LeetCode
+
+Repositorio del proyecto de resolución de problemas algorítmicos en JavaScript, documentando complejidad temporal, espacial y trazabilidad por commit.
+
+* **Estudiante:** Swann Rodriguez
+* **Usuario de GitHub:** Swann-cisne
+* **Lenguaje:** JavaScript
+
+## Tabla de Progreso y Trazabilidad
+
+| # | Semana | Problema (LeetCode) | Dificultad | Solución | Explicación | Commit SHA |
+|---|---|---|---|---|---|---|
+| 01 | Semana 1 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Código](./semana-01/problema-01/solucion.js) | [Explicación](./semana-01/problema-01/explicacion.md) | [`eed3fe5`](https://github.com/Swann-cisne/algorithm-challenge/commit/eed3fe53c8ac2b02c4b528b6b0057245884c4a8b) |
