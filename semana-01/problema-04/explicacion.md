@@ -36,6 +36,6 @@ Descartar de forma voraz (*greedy*) la línea más corta en cada iteración perm
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/container-with-most-water/submissions/2210373662/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:40
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* * **Commit SHA:** 0316d6daf7035bbd2aed39fa16df90a01e57fb55
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/0316d6daf7035bbd2aed39fa16df90a01e57fb55
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 17:44
