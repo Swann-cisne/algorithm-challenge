@@ -36,6 +36,6 @@ El uso de una estructura LIFO (*Last-In, First-Out*) mediante una pila resuelve 
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/valid-parentheses/submissions/2210367921/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:12
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** a73a1f161252616861c91544da9a9aeee99d84a2
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/a73a1f161252616861c91544da9a9aeee99d84a2
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 17:17
