@@ -36,6 +36,6 @@ El uso de un nodo ficticio inicial (`dummy`) evita condicionales adicionales par
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/add-two-numbers/submissions/2210370976/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:26
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** 7477d71229451bcb053799206b4f78437ec57e19
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/7477d71229451bcb053799206b4f78437ec57e19
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 17:30
