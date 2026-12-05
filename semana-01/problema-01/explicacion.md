@@ -36,6 +36,6 @@ Usar un `Set` junto con dos punteros evitó tener que reiniciar la búsqueda des
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/longest-substring-without-repeating-characters/submissions/2210348120/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 15:39
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** eed3fe53c8ac2b02c4b528b6b0057245884c4a8b
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/eed3fe53c8ac2b02c4b528b6b0057245884c4a8b
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 16:30
