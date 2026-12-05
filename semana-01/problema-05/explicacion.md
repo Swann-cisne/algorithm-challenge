@@ -36,6 +36,6 @@ Normalizar cada entrada mediante una clave canónica ordenada permite agrupar eq
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/group-anagrams/submissions/2210375039/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:47
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* ***Commit SHA:** e929a248f6a38a2fcc9cf1befc11968f576bfdd8
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/e929a248f6a38a2fcc9cf1befc11968f576bfdd8
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 17:51
