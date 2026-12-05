@@ -36,6 +36,6 @@ Ordenar el arreglo previamente reduce un problema cúbico de fuerza bruta ($O(n^
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/3sum/submissions/2210372311/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 17:33
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** 4fa6e163cea603f20ea1534cc51aaa363a7b0ce7
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/4fa6e163cea603f20ea1534cc51aaa363a7b0ce7
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 17:36
