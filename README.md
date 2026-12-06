@@ -21,3 +21,7 @@ Repositorio del proyecto de resolución de problemas algorítmicos en JavaScript
 | 08 | Semana 2 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Código](./semana-02/problema-08/solucion.js) | [Explicación](./semana-02/problema-08/explicacion.md) | [`a3a748e`](https://github.com/Swann-cisne/algorithm-challenge/commit/a3a748e8e85ba096b4aaac0b32fe50fcb3a5d3b2) |
 | 09 | Semana 2 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Código](./semana-02/problema-09/solucion.js) | [Explicación](./semana-02/problema-09/explicacion.md) | [`02f96fa`](https://github.com/Swann-cisne/algorithm-challenge/commit/02f96fac230dde2dc9138093c570049e138c0e5e) |
 | 10 | Semana 2 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | [Código](./semana-02/problema-10/solucion.js) | [Explicación](./semana-02/problema-10/explicacion.md) | [`69d2dd1`](https://github.com/Swann-cisne/algorithm-challenge/commit/69d2dd175f9b2bea5d8ae87d925d7e4588dca5fd) |
+
+
+
+> **Nota:** No revisé con anticipación que la entrega estaba distribuida por semanas, por lo que realicé y subí los 10 ejercicios en la misma fecha, respetando la estructura de carpetas, evidencias y commits individuales solicitados.
