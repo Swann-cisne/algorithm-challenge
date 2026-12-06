@@ -36,6 +36,6 @@ Ordenar los intervalos por su punto de inicio garantiza que las superposiciones 
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/merge-intervals/submissions/2210391830/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 19:20
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** ccc0c74c3904f6c3127702f04b4d78acf8aa6707
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/ccc0c74c3904f6c3127702f04b4d78acf8aa6707
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 19:24
