@@ -36,6 +36,6 @@ Descomponer cada resultado en el producto de su izquierda por el producto de su 
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/product-of-array-except-self/submissions/2210397833/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 19:52
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** a3a748e8e85ba096b4aaac0b32fe50fcb3a5d3b2
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/a3a748e8e85ba096b4aaac0b32fe50fcb3a5d3b2
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 19:57
