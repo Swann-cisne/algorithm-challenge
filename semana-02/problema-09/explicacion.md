@@ -36,6 +36,6 @@ El enfoque de dos punteros reduce la memoria de $O(n)$ a $O(1)$ frente a la solu
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/trapping-rain-water/submissions/2210467945/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 21:23
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* * **Commit SHA:** 02f96fac230dde2dc9138093c570049e138c0e5e
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/02f96fac230dde2dc9138093c570049e138c0e5e
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 21:27
