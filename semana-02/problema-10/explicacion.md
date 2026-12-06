@@ -36,6 +36,6 @@ Aplicar búsqueda binaria directamente sobre el índice de partición del arregl
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2210496822/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 21:49
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* * **Commit SHA:** 69d2dd175f9b2bea5d8ae87d925d7e4588dca5fd
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/69d2dd175f9b2bea5d8ae87d925d7e4588dca5fd
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 21:53
