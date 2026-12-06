@@ -36,6 +36,6 @@ El algoritmo de Kadane demuestra cómo descartar prefijos con suma negativa perm
 * **Capturas:** `./evidencias/accepted.png`
 * **URL del envío Accepted:** https://leetcode.com/problems/maximum-subarray/submissions/2210382173/
 * **Fecha y hora del Accepted (Guatemala UTC-6):** 05/12/2026 18:25
-* **Commit SHA:** [Pendiente]
-* **Enlace permanente al commit:** [Pendiente]
-* **Fecha y hora del commit (Guatemala UTC-6):** [Pendiente]
+* **Commit SHA:** c7eca282541c3032352320106e848b7632772173
+* **Enlace permanente al commit:** https://github.com/Swann-cisne/algorithm-challenge/commit/c7eca282541c3032352320106e848b7632772173
+* **Fecha y hora del commit (Guatemala UTC-6):** 05/12/2026 18:29
